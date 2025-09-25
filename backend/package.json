@@ -1,7 +1,7 @@
 {
   "name": "eventos-service",
   "version": "1.0.0",
-  "description": "Backend en Node.js para gestionar eventos con CRUD",
+  "description": "Backend en Node.js para gestionar eventos con CRUD en MongoDB",
   "main": "test.js",
   "type": "module",
   "scripts": {
@@ -13,10 +13,9 @@
   "dependencies": {
     "express": "^4.18.2",
     "cors": "^2.8.5",
-    "uuid": "^9.0.0"
+    "mongoose": "^8.6.0"
   },
   "devDependencies": {
     "nodemon": "^3.1.10"
   }
 }
-
