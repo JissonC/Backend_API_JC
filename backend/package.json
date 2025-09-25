@@ -1,0 +1,22 @@
+{
+  "name": "eventos-service",
+  "version": "1.0.0",
+  "description": "Backend en Node.js para gestionar eventos con CRUD",
+  "main": "test.js",
+  "type": "module",
+  "scripts": {
+    "start": "node test.js",
+    "dev": "nodemon test.js"
+  },
+  "author": "Jisson",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
+
